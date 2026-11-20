@@ -1,0 +1,26 @@
+{
+  "property": "Illustrative 240-unit garden-style multifamily, Sun Belt",
+  "hold_years": 5,
+  "unit_mix": [
+    {"type": "1BR", "units": 120, "monthly_rent": 1450},
+    {"type": "2BR", "units": 96,  "monthly_rent": 1850},
+    {"type": "3BR", "units": 24,  "monthly_rent": 2300}
+  ],
+  "other_income_per_unit_month": 95,
+  "rent_growth": [0.030, 0.035, 0.035, 0.030, 0.030, 0.030],
+  "vacancy": [0.07, 0.06, 0.055, 0.055, 0.055, 0.055],
+  "concessions_bad_debt": 0.015,
+  "opex_per_unit_year": 6200,
+  "opex_growth": 0.03,
+  "management_fee_pct_egi": 0.03,
+  "property_tax_pct_price": 0.0115,
+  "capex_reserve_per_unit_year": 300,
+  "renovation": {"units_per_year": [60, 60, 40, 0, 0], "cost_per_unit": 9000, "rent_premium_monthly": 140},
+  "purchase_cap_rate": 0.0550,
+  "closing_costs_pct": 0.015,
+  "exit_cap_rate": 0.0575,
+  "selling_costs_pct": 0.02,
+  "loan": {"ltv": 0.60, "rate": 0.0625, "amort_years": 30, "io_years": 2, "origination_fee_pct": 0.01},
+  "waterfall": {"lp_share": 0.90, "gp_share": 0.10, "pref": 0.08,
+                "tiers": [{"irr_hurdle": 0.12, "gp_promote": 0.20}, {"irr_hurdle": 0.15, "gp_promote": 0.30}, {"irr_hurdle": null, "gp_promote": 0.40}]}
+}
